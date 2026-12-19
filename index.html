@@ -4,23 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fresh Roast — Mani Mansion Heritage Café &amp; Dining | Ahmedabad</title>
-  <meta name="description" content="Fresh Roast at Mani Mansion Heritage Hotel, Paldi, Ahmedabad. Multi-cuisine courtyard café &amp; fine dining in a 100-year-old heritage haveli. Open 11 AM – 11 PM." />
+  <meta name="description" content="Fresh Roast at Mani Mansion Heritage Hotel, Paldi, Ahmedabad. Multi-cuisine courtyard café &amp; fine dining in a 100-year-old heritage haveli." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Demo Ribbon -->
   <div class="demo-banner">
     <span>Sample Website Preview for <strong>Fresh Roast – Mani Mansion</strong></span>
     <button id="openAdminBtn" class="banner-btn" type="button">Try Admin Panel Demo</button>
   </div>
 
-  <!-- Navbar -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#home" class="brand">
+      <a href="index.html" class="brand">
         <span class="brand-title">Fresh Roast</span>
         <span class="brand-sub">AT MANI MANSION</span>
       </a>
@@ -28,17 +26,16 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="nav-links" id="navLinks">
-        <a href="#about">Heritage</a>
-        <a href="#menu">Menu</a>
-        <a href="#reserve">Reserve</a>
-        <a href="#visit">Visit Us</a>
-        <a href="#reserve" class="btn btn-primary btn-sm">Book a Table</a>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">Heritage</a>
+        <a href="menu.html">Menu</a>
+        <a href="visit.html">Visit Us</a>
+        <a href="reserve.html" class="btn btn-primary btn-sm">Book a Table</a>
       </nav>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section id="home" class="hero">
+  <section class="hero">
     <div class="hero-overlay"></div>
     <div class="container hero-content">
       <p class="eyebrow">Est. in a 100-Year-Old Heritage Haveli • Paldi, Ahmedabad</p>
@@ -48,8 +45,8 @@
         North Indian, Continental, Italian &amp; artisanal coffee — served daily from 11 AM to 11 PM.
       </p>
       <div class="hero-actions">
-        <a href="#menu" class="btn btn-primary">Explore Menu</a>
-        <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+        <a href="menu.html" class="btn btn-primary">Explore Full Menu</a>
+        <a href="reserve.html" class="btn btn-outline">Reserve a Table</a>
       </div>
       <div class="hero-highlights">
         <div class="highlight-card">
@@ -68,179 +65,64 @@
     </div>
   </section>
 
-  <!-- About / Heritage -->
-  <section id="about" class="section about-section">
-    <div class="container about-grid">
-      <div class="about-image-wrap">
-        <img
-          src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
-          alt="Warm heritage café courtyard dining"
-          class="about-image"
-        />
-        <div class="heritage-badge">
-          <span class="badge-num">100+</span>
-          <span class="badge-txt">Years of Heritage Charm</span>
-        </div>
-      </div>
-      <div class="about-text">
-        <p class="section-tag">Our Story</p>
-        <h2>A Peaceful Escape in the Heart of Ahmedabad</h2>
-        <p>
-          Tucked inside <strong>Mani Mansion Heritage Hotel</strong> behind Mehdi Nawaz Jung Hall,
-          Fresh Roast brings together timeless haveli architecture, lush courtyard seating, and a
-          thoughtfully curated vegetarian menu.
-        </p>
-        <p>
-          Whether you are stopping by for a freshly brewed cappuccino, a family dinner with
-          classic North Indian favourites, or comforting Italian mains, every dish is prepared to
-          be savoured slowly.
-        </p>
-        <div class="feature-list">
-          <div class="feature-item">
-            <span class="feature-dot"></span>
-            <span>Multi-Cuisine Dining (North Indian, Italian, Continental &amp; Thai)</span>
-          </div>
-          <div class="feature-item">
-            <span class="feature-dot"></span>
-            <span>Serene Heritage Courtyard &amp; Indoor Seating</span>
-          </div>
-          <div class="feature-item">
-            <span class="feature-dot"></span>
-            <span>Ideal for Family Dinners, Meetings &amp; Small Celebrations</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Menu Section -->
-  <section id="menu" class="section menu-section">
+  <!-- Quick Intro Cards -->
+  <section class="section">
     <div class="container">
       <div class="section-head">
-        <p class="section-tag">Curated Favourites</p>
-        <h2>Our Signature Menu</h2>
-        <p class="section-desc">
-          Popular dishes guests love at Fresh Roast. Menu items &amp; prices can be updated anytime from the Admin Panel.
-        </p>
+        <p class="section-tag">Welcome</p>
+        <h2>Experience Mani Mansion</h2>
+        <p class="section-desc">Explore our heritage story, signature vegetarian dishes, or book your courtyard table online.</p>
       </div>
-
-      <div class="filter-bar" id="filterBar" role="tablist" aria-label="Menu Categories">
-        <button class="filter-btn active" data-category="All" type="button">All</button>
-        <button class="filter-btn" data-category="Starters" type="button">Starters</button>
-        <button class="filter-btn" data-category="Mains" type="button">Mains</button>
-        <button class="filter-btn" data-category="Beverages" type="button">Beverages</button>
-        <button class="filter-btn" data-category="Desserts" type="button">Desserts</button>
-      </div>
-
-      <div class="menu-grid" id="menuGrid">
-        <!-- Populated by script.js -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Reservation Section -->
-  <section id="reserve" class="section reserve-section">
-    <div class="container reserve-grid">
-      <div class="reserve-info">
-        <p class="section-tag">Table Booking</p>
-        <h2>Reserve Your Courtyard Table</h2>
-        <p>
-          Skip the wait — send us a quick table request on WhatsApp and our team will confirm your
-          seating shortly.
-        </p>
-        <div class="contact-quick">
-          <a href="tel:+919601472924" class="quick-link">📞 +91 96014 72924</a>
-          <a href="tel:07926578520" class="quick-link">☎️ 079 2657 8520</a>
-        </div>
-      </div>
-
-      <form class="reserve-form" id="reserveForm">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="guestName">Your Name</label>
-            <input type="text" id="guestName" placeholder="e.g. Aarav Patel" required />
-          </div>
-          <div class="form-group">
-            <label for="guestPhone">Phone Number</label>
-            <input type="tel" id="guestPhone" placeholder="+91 98XXX XXXXX" required />
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="guestDate">Date</label>
-            <input type="date" id="guestDate" required />
-          </div>
-          <div class="form-group">
-            <label for="guestTime">Preferred Time</label>
-            <input type="time" id="guestTime" value="19:30" required />
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="guestCount">Number of Guests</label>
-          <select id="guestCount">
-            <option value="2">2 Guests</option>
-            <option value="3">3 Guests</option>
-            <option value="4" selected>4 Guests</option>
-            <option value="6">6 Guests</option>
-            <option value="8+">8+ Guests (Group / Celebration)</option>
-          </select>
-        </div>
-        <button type="submit" class="btn btn-primary btn-block">Request Table on WhatsApp</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- Visit / Location -->
-  <section id="visit" class="section visit-section">
-    <div class="container visit-grid">
-      <div class="visit-details">
-        <p class="section-tag">Find Us</p>
-        <h2>Visit Fresh Roast</h2>
-        <div class="info-block">
-          <h4>Address</h4>
-          <p>
-            Mani Mansion Heritage Hotel, 1, Shantikunj Society,<br />
-            Behind Mehdi Nawaz Jung Hall, near Paldi Cross Road,<br />
-            Ellisbridge, Paldi, Ahmedabad, Gujarat 380007
-          </p>
-        </div>
-        <div class="info-block">
-          <h4>Opening Hours</h4>
-          <p>Monday – Sunday: <strong>11:00 AM – 11:00 PM</strong></p>
-        </div>
-        <div class="info-block">
-          <h4>Contact</h4>
-          <p>
-            Mobile: <a href="tel:+919601472924">+91 96014 72924</a><br />
-            Landline: <a href="tel:07926578520">079 2657 8520</a>
-          </p>
-        </div>
-        <a
-          href="https://www.google.com/maps/search/?api=1&query=Fresh+Roast+Mani+Mansion+Paldi+Ahmedabad"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-outline-dark"
-        >
-          Open in Google Maps
+      <div class="quick-grid">
+        <a href="about.html" class="quick-card">
+          <span class="quick-num">01</span>
+          <h3>Our Heritage</h3>
+          <p>Dine inside a 100-year-old haveli courtyard surrounded by timeless architecture.</p>
+          <span class="quick-arrow">Read Story →</span>
+        </a>
+        <a href="menu.html" class="quick-card">
+          <span class="quick-num">02</span>
+          <h3>Signature Menu</h3>
+          <p>From Tandoori Paneer Tikka &amp; Ravioli to freshly brewed Cappuccino &amp; Mohanthal.</p>
+          <span class="quick-arrow">Browse Menu →</span>
+        </a>
+        <a href="reserve.html" class="quick-card">
+          <span class="quick-num">03</span>
+          <h3>Table Booking</h3>
+          <p>Reserve a cozy corner for family dinners, coffee catch-ups, or celebrations.</p>
+          <span class="quick-arrow">Reserve Now →</span>
         </a>
       </div>
-      <div class="map-card">
-        <iframe
-          title="Fresh Roast Mani Mansion Location Map"
-          src="https://maps.google.com/maps?q=Mani%20Mansion%20Heritage%20Hotel%20Paldi%20Ahmedabad&t=&z=15&ie=UTF8&iwloc=&output=embed"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-        ></iframe>
+    </div>
+  </section>
+
+  <!-- Featured Dishes Preview -->
+  <section class="section menu-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-tag">Guest Favourites</p>
+        <h2>Popular Picks</h2>
+        <p class="section-desc">A glimpse of the dishes our guests love most.</p>
+      </div>
+      <div class="menu-grid" id="featuredMenuGrid"></div>
+      <div class="center-cta">
+        <a href="menu.html" class="btn btn-outline-dark">View Complete Menu</a>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
       <div>
         <span class="brand-title footer-brand">Fresh Roast</span>
         <p class="footer-note">At Mani Mansion Heritage Hotel, Paldi, Ahmedabad.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">Heritage</a>
+        <a href="menu.html">Menu</a>
+        <a href="reserve.html">Reserve</a>
+        <a href="visit.html">Visit Us</a>
       </div>
       <p class="footer-copy">Demo Website Preview • Includes Live Admin Panel Concept</p>
     </div>
@@ -252,11 +134,10 @@
       <div class="modal-header">
         <div>
           <h3 id="adminTitle">Admin Panel Demo</h3>
-          <p class="modal-sub">Add or remove menu items live — changes reflect immediately on the site.</p>
+          <p class="modal-sub">Add or remove menu items live — changes reflect immediately on Home &amp; Menu pages.</p>
         </div>
         <button class="modal-close" id="closeAdminBtn" aria-label="Close Admin Panel" type="button">×</button>
       </div>
-
       <form id="adminForm" class="admin-form">
         <div class="form-row">
           <div class="form-group">
@@ -285,7 +166,6 @@
         </div>
         <button type="submit" class="btn btn-primary btn-block">+ Add Dish to Menu</button>
       </form>
-
       <div class="admin-list-wrap">
         <div class="admin-list-head">
           <h4>Current Menu Items (<span id="adminCount">0</span>)</h4>

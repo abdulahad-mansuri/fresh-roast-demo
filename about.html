@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Heritage — Fresh Roast at Mani Mansion | Ahmedabad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-banner">
+    <span>Sample Website Preview for <strong>Fresh Roast – Mani Mansion</strong></span>
+    <button id="openAdminBtn" class="banner-btn" type="button">Try Admin Panel Demo</button>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">Fresh Roast</span>
+        <span class="brand-sub">AT MANI MANSION</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" type="button">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">Heritage</a>
+        <a href="menu.html">Menu</a>
+        <a href="visit.html">Visit Us</a>
+        <a href="reserve.html" class="btn btn-primary btn-sm">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Our Story</p>
+      <h1>Heritage Charm, Modern Warmth</h1>
+      <p class="page-hero-lead">Inside a 100-year-old haveli in the heart of Paldi, Ahmedabad.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about-grid">
+      <div class="about-image-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
+          alt="Warm heritage café courtyard dining"
+          class="about-image"
+        />
+        <div class="heritage-badge">
+          <span class="badge-num">100+</span>
+          <span class="badge-txt">Years of Heritage Charm</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-tag">Mani Mansion</p>
+        <h2>A Peaceful Escape in Ahmedabad</h2>
+        <p>
+          Tucked inside <strong>Mani Mansion Heritage Hotel</strong> behind Mehdi Nawaz Jung Hall,
+          Fresh Roast brings together timeless haveli architecture, lush courtyard seating, and a
+          thoughtfully curated vegetarian menu.
+        </p>
+        <p>
+          Whether you are stopping by for a freshly brewed cappuccino, a family dinner with
+          classic North Indian favourites, or comforting Italian mains, every dish is prepared to
+          be savoured slowly.
+        </p>
+        <div class="feature-list">
+          <div class="feature-item">
+            <span class="feature-dot"></span>
+            <span>Multi-Cuisine Dining (North Indian, Italian, Continental &amp; Thai)</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-dot"></span>
+            <span>Serene Heritage Courtyard &amp; Indoor Seating</span>
+          </div>
+          <div class="feature-item">
+            <span class="feature-dot"></span>
+            <span>Ideal for Family Dinners, Meetings &amp; Small Celebrations</span>
+          </div>
+        </div>
+        <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="menu.html" class="btn btn-primary">Explore Menu</a>
+          <a href="reserve.html" class="btn btn-outline-dark">Book a Table</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-title footer-brand">Fresh Roast</span>
+        <p class="footer-note">At Mani Mansion Heritage Hotel, Paldi, Ahmedabad.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">Heritage</a>
+        <a href="menu.html">Menu</a>
+        <a href="reserve.html">Reserve</a>
+        <a href="visit.html">Visit Us</a>
+      </div>
+      <p class="footer-copy">Demo Website Preview • Includes Live Admin Panel Concept</p>
+    </div>
+  </footer>
+
+  <!-- Admin Panel Demo Modal -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-labelledby="adminTitle">
+      <div class="modal-header">
+        <div>
+          <h3 id="adminTitle">Admin Panel Demo</h3>
+          <p class="modal-sub">Add or remove menu items live — changes reflect immediately on Home &amp; Menu pages.</p>
+        </div>
+        <button class="modal-close" id="closeAdminBtn" aria-label="Close Admin Panel" type="button">×</button>
+      </div>
+      <form id="adminForm" class="admin-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="itemName">Dish Name</label>
+            <input type="text" id="itemName" placeholder="e.g. Classic Margherita Pizza" required />
+          </div>
+          <div class="form-group">
+            <label for="itemPrice">Price (₹)</label>
+            <input type="number" id="itemPrice" placeholder="320" min="1" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="itemCategory">Category</label>
+            <select id="itemCategory">
+              <option value="Starters">Starters</option>
+              <option value="Mains">Mains</option>
+              <option value="Beverages">Beverages</option>
+              <option value="Desserts">Desserts</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="itemDesc">Short Description</label>
+            <input type="text" id="itemDesc" placeholder="Fresh basil, mozzarella &amp; tangy tomato sauce" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">+ Add Dish to Menu</button>
+      </form>
+      <div class="admin-list-wrap">
+        <div class="admin-list-head">
+          <h4>Current Menu Items (<span id="adminCount">0</span>)</h4>
+          <button id="resetMenuBtn" class="text-btn" type="button">Reset Default Menu</button>
+        </div>
+        <div id="adminList" class="admin-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Us — Fresh Roast at Mani Mansion | Ahmedabad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-banner">
+    <span>Sample Website Preview for <strong>Fresh Roast – Mani Mansion</strong></span>
+    <button id="openAdminBtn" class="banner-btn" type="button">Try Admin Panel Demo</button>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">Fresh Roast</span>
+        <span class="brand-sub">AT MANI MANSION</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" type="button">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">Heritage</a>
+        <a href="menu.html">Menu</a>
+        <a href="visit.html" class="active">Visit Us</a>
+        <a href="reserve.html" class="btn btn-primary btn-sm">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Find Us</p>
+      <h1>Visit Fresh Roast</h1>
+      <p class="page-hero-lead">Located inside Mani Mansion Heritage Hotel, Paldi, Ellisbridge, Ahmedabad.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container visit-grid">
+      <div class="visit-details">
+        <p class="section-tag">Location &amp; Hours</p>
+        <h2>Plan Your Visit</h2>
+        <div class="info-block">
+          <h4>Address</h4>
+          <p>
+            Mani Mansion Heritage Hotel, 1, Shantikunj Society,<br />
+            Behind Mehdi Nawaz Jung Hall, near Paldi Cross Road,<br />
+            Ellisbridge, Paldi, Ahmedabad, Gujarat 380007
+          </p>
+        </div>
+        <div class="info-block">
+          <h4>Opening Hours</h4>
+          <p>Monday – Sunday: <strong>11:00 AM – 11:00 PM</strong></p>
+        </div>
+        <div class="info-block">
+          <h4>Contact</h4>
+          <p>
+            Mobile: <a href="tel:+919601472924">+91 96014 72924</a><br />
+            Landline: <a href="tel:07926578520">079 2657 8520</a>
+          </p>
+        </div>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Fresh+Roast+Mani+Mansion+Paldi+Ahmedabad"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-dark"
+          >
+            Open in Google Maps
+          </a>
+          <a href="reserve.html" class="btn btn-primary">Reserve a Table</a>
+        </div>
+      </div>
+      <div class="map-card">
+        <iframe
+          title="Fresh Roast Mani Mansion Location Map"
+          src="https://maps.google.com/maps?q=Mani%20Mansion%20Heritage%20Hotel%20Paldi%20Ahmedabad&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-title footer-brand">Fresh Roast</span>
+        <p class="footer-note">At Mani Mansion Heritage Hotel, Paldi, Ahmedabad.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">Heritage</a>
+        <a href="menu.html">Menu</a>
+        <a href="reserve.html">Reserve</a>
+        <a href="visit.html">Visit Us</a>
+      </div>
+      <p class="footer-copy">Demo Website Preview • Includes Live Admin Panel Concept</p>
+    </div>
+  </footer>
+
+  <!-- Admin Panel Demo Modal -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-labelledby="adminTitle">
+      <div class="modal-header">
+        <div>
+          <h3 id="adminTitle">Admin Panel Demo</h3>
+          <p class="modal-sub">Add or remove menu items live — changes reflect immediately on Home &amp; Menu pages.</p>
+        </div>
+        <button class="modal-close" id="closeAdminBtn" aria-label="Close Admin Panel" type="button">×</button>
+      </div>
+      <form id="adminForm" class="admin-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="itemName">Dish Name</label>
+            <input type="text" id="itemName" placeholder="e.g. Classic Margherita Pizza" required />
+          </div>
+          <div class="form-group">
+            <label for="itemPrice">Price (₹)</label>
+            <input type="number" id="itemPrice" placeholder="320" min="1" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="itemCategory">Category</label>
+            <select id="itemCategory">
+              <option value="Starters">Starters</option>
+              <option value="Mains">Mains</option>
+              <option value="Beverages">Beverages</option>
+              <option value="Desserts">Desserts</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="itemDesc">Short Description</label>
+            <input type="text" id="itemDesc" placeholder="Fresh basil, mozzarella &amp; tangy tomato sauce" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">+ Add Dish to Menu</button>
+      </form>
+      <div class="admin-list-wrap">
+        <div class="admin-list-head">
+          <h4>Current Menu Items (<span id="adminCount">0</span>)</h4>
+          <button id="resetMenuBtn" class="text-btn" type="button">Reset Default Menu</button>
+        </div>
+        <div id="adminList" class="admin-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
